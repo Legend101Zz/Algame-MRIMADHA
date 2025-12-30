@@ -1453,3 +1453,9 @@ Made with ❤️ by traders who code
 [⬆ back to top](#)
 
 </div>
+
+## Development log
+
+### 2025-12-30
+- Instrument the search depth so the reported count matches the count actually performed.
+- Rework the move generator so the ordering holds across runs.
