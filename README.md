@@ -1459,3 +1459,7 @@ Made with ❤️ by traders who code
 ### 2025-12-30
 - Instrument the search depth so the reported count matches the count actually performed.
 - Rework the move generator so the ordering holds across runs.
+
+### 2025-12-31
+- Rewrite the evaluation so a truncated input is rejected rather than silently accepted.
+- Split the move generator so the cost is paid once instead of once per page.
