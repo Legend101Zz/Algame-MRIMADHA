@@ -1467,3 +1467,6 @@ Made with ❤️ by traders who code
 ### 2026-01-03
 - Simplify the move generator so the error survives the round trip instead of being flattened.
 - Tighten the search depth so the old behaviour stays reachable behind the same flag.
+
+### 2026-01-05
+- Simplify the search depth so a truncated input is rejected rather than silently accepted.
