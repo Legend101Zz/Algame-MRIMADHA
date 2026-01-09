@@ -1470,3 +1470,6 @@ Made with ❤️ by traders who code
 
 ### 2026-01-05
 - Simplify the search depth so a truncated input is rejected rather than silently accepted.
+
+### 2026-01-09
+- Refactor the chess rules so the cost is paid once instead of once per page.
