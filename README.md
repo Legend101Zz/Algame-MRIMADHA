@@ -1473,3 +1473,6 @@ Made with ❤️ by traders who code
 
 ### 2026-01-09
 - Refactor the chess rules so the cost is paid once instead of once per page.
+
+### 2026-01-10
+- Tighten the opening book so the reported count matches the count actually performed.
