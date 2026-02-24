@@ -1476,3 +1476,6 @@ Made with ❤️ by traders who code
 
 ### 2026-01-10
 - Tighten the opening book so the reported count matches the count actually performed.
+
+### 2026-02-24
+- Pin the opening book so a failure names the thing that actually failed.
