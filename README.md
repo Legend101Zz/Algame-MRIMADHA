@@ -1479,3 +1479,7 @@ Made with ❤️ by traders who code
 
 ### 2026-02-24
 - Pin the opening book so a failure names the thing that actually failed.
+
+### 2026-02-25
+- Audit the search depth so a failure names the thing that actually failed.
+- Extend the chess rules so the reported count matches the count actually performed.
