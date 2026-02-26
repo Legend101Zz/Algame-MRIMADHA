@@ -1483,3 +1483,7 @@ Made with ❤️ by traders who code
 ### 2026-02-25
 - Audit the search depth so a failure names the thing that actually failed.
 - Extend the chess rules so the reported count matches the count actually performed.
+
+### 2026-02-26
+- Rewrite the opening book so the error survives the round trip instead of being flattened.
+- Harden the search depth so the slow path is only taken when it is needed.
