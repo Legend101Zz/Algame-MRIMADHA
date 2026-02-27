@@ -1487,3 +1487,6 @@ Made with ❤️ by traders who code
 ### 2026-02-26
 - Rewrite the opening book so the error survives the round trip instead of being flattened.
 - Harden the search depth so the slow path is only taken when it is needed.
+
+### 2026-02-27
+- Pin the move generator so the same input no longer produces two different results.
