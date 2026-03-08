@@ -1490,3 +1490,6 @@ Made with ❤️ by traders who code
 
 ### 2026-02-27
 - Pin the move generator so the same input no longer produces two different results.
+
+### 2026-03-08
+- Fix the evaluation so the narrow case stops going through the wide path.
