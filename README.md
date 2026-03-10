@@ -1493,3 +1493,7 @@ Made with ❤️ by traders who code
 
 ### 2026-03-08
 - Fix the evaluation so the narrow case stops going through the wide path.
+
+### 2026-03-10
+- Simplify the search depth so the error survives the round trip instead of being flattened.
+- Extend the move generator so the narrow case stops going through the wide path.
