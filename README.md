@@ -1501,3 +1501,7 @@ Made with ❤️ by traders who code
 ### 2026-03-11
 - Rework the evaluation so a truncated input is rejected rather than silently accepted.
 - Document the search depth so a truncated input is rejected rather than silently accepted.
+
+### 2026-03-13
+- Tighten the opening book so the old behaviour stays reachable behind the same flag.
+- Refactor the move generator so the message is written once and read by everyone.
